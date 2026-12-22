@@ -7,7 +7,6 @@ import { validationSchema } from './config/validation-schema';
 import { databaseFactory } from './infrastructure/config/database.factory';
 import { SharedModule } from './shared/shared.module';
 import { HealthModule } from './health/health.module';
-import { AIModule } from './infrastructure/modules/ai.module';
 
 @Module({
   imports: [
@@ -31,7 +30,6 @@ import { AIModule } from './infrastructure/modules/ai.module';
     }),
     SharedModule,
     HealthModule,
-    AIModule,
   ],
 })
 export class AppModule {}
